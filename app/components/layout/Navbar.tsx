@@ -47,7 +47,7 @@ export default function Navbar() {
                 size="small"
                 className="!rounded-full"
                 onClick={() =>
-                  window.open("/cv/Marcos-Paulo-CV.pdf", "_blank")
+                  window.open("/cv/cv.pdf", "_blank")
                 }
               />
             </div>
